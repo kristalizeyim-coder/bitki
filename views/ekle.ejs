@@ -1,0 +1,10 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<div class="container mt-4">
+    <h3>Yeni Bitki Kaydı</h3>
+    <form action="/ekle" method="POST" class="col-md-6 p-0">
+        <input type="text" name="isim" placeholder="Bitki İsmi" class="form-control mb-2" required>
+        <input type="text" name="tur" placeholder="Türü (Örn: Kaktüs)" class="form-control mb-2" required>
+        <input type="text" name="su" placeholder="Sulama Sıklığı" class="form-control mb-2" required>
+        <button type="submit" class="btn btn-success">Sisteme Ekle</button>
+    </form>
+</div>

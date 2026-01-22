@@ -1,0 +1,10 @@
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+<div class="container mt-4">
+    <h3>Bitki Bilgisini Güncelle</h3>
+    <form action="/guncelle/<%= bitki.id %>" method="POST" class="col-md-6 p-0">
+        <input type="text" name="isim" value="<%= bitki.isim %>" class="form-control mb-2">
+        <input type="text" name="tur" value="<%= bitki.tur %>" class="form-control mb-2">
+        <input type="text" name="su" value="<%= bitki.su %>" class="form-control mb-2">
+        <button type="submit" class="btn btn-primary">Değişiklikleri Kaydet</button>
+    </form>
+</div>
